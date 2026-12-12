@@ -1,0 +1,6 @@
+provider_plan,monthly_usd_promotional,vcpu,ram,storage,bandwidth,billing,source
+Vultr Regular Performance (entry),2.50,1,512 MB,10 GB SSD,0.5 TB,Hourly or monthly,https://serverbudget.com/digitalocean-vs-vultr-vs-hostinger
+Vultr Regular Performance (1 GB),5.00,1,1 GB,25 GB SSD,1 TB,Hourly or monthly,https://serverbudget.com/digitalocean-vs-vultr-vs-hostinger
+DigitalOcean Shared CPU (entry),4.00,1,512 MiB (basic),10 GB SSD,0.5 TB,Hourly or monthly,https://serverbudget.com/digitalocean-vs-vultr-vs-hostinger
+DigitalOcean Premium Shared,7.00,1,1 GB,25 GB NVMe,1 TB,Hourly or monthly,https://serverbudget.com/digitalocean-vs-vultr-vs-hostinger
+Hostinger KVM 1 (promo),6.49,1,4 GB,50 GB NVMe,4 TB,Monthly (renews $11.99),https://serverbudget.com/digitalocean-vs-vultr-vs-hostinger
