@@ -1,0 +1,8 @@
+plan_slug,hourly_usd,monthly_cap_usd,derived_break_even_hours,derived_days_at_24h,source
+s-1vcpu-512mb-10gb,0.00595,4,672.27,28.01,https://serverbudget.com/cheap-vps-hourly-monthly-annual-cost
+s-1vcpu-1gb,0.00893,6,671.89,28.00,https://serverbudget.com/cheap-vps-hourly-monthly-annual-cost
+s-1vcpu-2gb,0.01786,12,671.89,28.00,https://serverbudget.com/cheap-vps-hourly-monthly-annual-cost
+s-2vcpu-2gb,0.02679,18,671.89,28.00,https://serverbudget.com/cheap-vps-hourly-monthly-annual-cost
+s-2vcpu-4gb,0.03571,24,672.08,28.00,https://serverbudget.com/cheap-vps-hourly-monthly-annual-cost
+s-4vcpu-8gb,0.07143,48,671.99,28.00,https://serverbudget.com/cheap-vps-hourly-monthly-annual-cost
+s-8vcpu-16gb,0.14286,96,671.99,28.00,https://serverbudget.com/cheap-vps-hourly-monthly-annual-cost
