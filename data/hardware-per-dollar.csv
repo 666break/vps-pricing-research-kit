@@ -1,0 +1,13 @@
+vendor,plan_label_source,monthly_usd,vcpu,ram_gb,storage_gb,storage_type,vcpu_per_dollar,ram_gb_per_dollar,storage_gb_per_dollar,source
+vps.us,KVM1-US,10,1,1,20,NVMe,0.100,0.100,2.00,https://serverbudget.com/cheap-vps-benchmark-per-dollar
+vps.us,KVM2-US,20,2,2,25,NVMe,0.100,0.100,1.25,https://serverbudget.com/cheap-vps-benchmark-per-dollar
+vps.us,KVM4-US,40,4,4,40,NVMe,0.100,0.100,1.00,https://serverbudget.com/cheap-vps-benchmark-per-dollar
+vps.us,KVM8-US,80,8,8,80,NVMe,0.100,0.100,1.00,https://serverbudget.com/cheap-vps-benchmark-per-dollar
+LiquidWeb,(no plan name on source),11,1,2,60,unspecified,0.091,0.182,5.45,https://serverbudget.com/cheap-vps-benchmark-per-dollar
+LiquidWeb,(no plan name on source),17,2,4,80,unspecified,0.118,0.235,4.71,https://serverbudget.com/cheap-vps-benchmark-per-dollar
+LiquidWeb,(no plan name on source),22,2,6,120,unspecified,0.091,0.273,5.45,https://serverbudget.com/cheap-vps-benchmark-per-dollar
+LiquidWeb,(no plan name on source),45,4,8,240,unspecified,0.089,0.178,5.33,https://serverbudget.com/cheap-vps-benchmark-per-dollar
+LiquidWeb,(no plan name on source),67,4,12,320,unspecified,0.060,0.179,4.78,https://serverbudget.com/cheap-vps-benchmark-per-dollar
+LiquidWeb,(no plan name on source),90,6,16,440,unspecified,0.067,0.178,4.89,https://serverbudget.com/cheap-vps-benchmark-per-dollar
+LiquidWeb,(no plan name on source),123,6,24,540,unspecified,0.049,0.195,4.39,https://serverbudget.com/cheap-vps-benchmark-per-dollar
+LiquidWeb,(no plan name on source),179,8,32,640,unspecified,0.045,0.179,3.58,https://serverbudget.com/cheap-vps-benchmark-per-dollar
