@@ -1,0 +1,5 @@
+memory_mib,vcpu,transfer_gib,ssd_gib,hourly_usd,monthly_usd,source
+512,1,500,10,0.00595,4.00,https://serverbudget.com/cheap-vps-entry-price
+1024,1,1000,25,0.00893,6.00,https://serverbudget.com/cheap-vps-entry-price
+2048,2,3000,60,0.02679,18.00,https://serverbudget.com/cheap-vps-entry-price
+16384,8,6000,320,0.14286,96.00,https://serverbudget.com/cheap-vps-entry-price
